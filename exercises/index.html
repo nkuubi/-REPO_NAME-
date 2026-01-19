@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exercises • Real Analysis</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../"><img src="../assets/logo.svg" alt="RA" width="36" height="36" /><span>Real Analysis</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <ul id="nav-menu" class="menu">
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a href="../lectures/">Lectures</a></li>
+          <li><a aria-current="page" href="./">Exercises</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="../" aria-label="Home">⌂</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" id="main">
+    <div class="container">
+      <h1>Exercises</h1>
+      <p>Problem sets focus on proof-writing, examples/counterexamples, and technique. Hints support productive struggle.</p>
+
+      <article class="card">
+        <h2>Problem Set 1 — Foundations</h2>
+        <ol>
+          <li>Show that if $S\subseteq\mathbb{R}$ is nonempty and bounded above, then $\sup S$ is unique.</li>
+          <li>Prove the Archimedean property: $\forall x\in\mathbb{R}\,\exists n\in\mathbb{N}$ with $n>x$.</li>
+          <li>Give an explicit sequence of rationals converging to $\sqrt{2}$.</li>
+          <li>Show $\mathbb{Q}$ is countable.</li>
+          <li>Give an example of a bounded sequence with no limit.</li>
+          <li>Prove that every Cauchy sequence in $\mathbb{R}$ is bounded.</li>
+          <li>Let $(x_n)$ be increasing and bounded. Prove $(x_n)$ converges and identify its limit.</li>
+          <li>Show that if $\sum a_n$ converges absolutely then it converges.</li>
+          <li>Construct a function continuous at exactly one point.</li>
+          <li>Find a sequence $(x_n)$ with $x_n\to 0$ but $(\sin(1/x_n))$ does not converge.</li>
+        </ol>
+        <details><summary>Hints</summary>
+          <ul>
+            <li>(1) If $u$ and $v$ are both least upper bounds, compare $u\le v$ and $v\le u$.</li>
+            <li>(2) Consider $n=\lfloor x\rfloor+1$ or use contradiction with the set $\{1,2,\dots\}$.</li>
+            <li>(3) Use Newton’s method or nested intervals around $\sqrt{2}$.</li>
+            <li>(4) Enumerate $\mathbb{Z}\times\mathbb{N}$ and map to $\mathbb{Q}$ via reduced fractions.</li>
+            <li>(8) Triangle inequality on tails; compare to $\sum |a_n|$.</li>
+          </ul>
+        </details>
+      </article>
+
+      <p>More sets coming soon: Limits/Continuity, Differentiation, Integration, Metric Spaces, Uniform Convergence, Measure.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p><a href="../">Back to home</a></p></div></footer>
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }, svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script type="module" src="../scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+[
+  { "url": "index.html", "title": "Real Analysis — Home", "summary": "Overview, features, and course outline.", "keywords": ["foundations","sequences","limits","continuity","differentiation","integration","metric","uniform","measure"] },
+  { "url": "lectures/index.html#foundations", "title": "Foundations", "summary": "Completeness, sup/inf, Archimedean, countability.", "keywords": ["completeness","supremum","infimum","archimedean","countable"] },
+  { "url": "lectures/index.html#sequences", "title": "Sequences and Series", "summary": "Cauchy, monotone convergence, comparison, ratio, root.", "keywords": ["cauchy","series","ratio","root","monotone"] },
+  { "url": "lectures/index.html#limits", "title": "Limits and Continuity", "summary": "epsilon-delta, continuous maps, open set definition.", "keywords": ["epsilon","delta","continuity","open sets"] },
+  { "url": "exercises/index.html", "title": "Exercises — Set 1", "summary": "Ten foundational problems with hints.", "keywords": ["problems","proof","countable","archimedean","cauchy"] },
+  { "url": "syllabus.html", "title": "Syllabus", "summary": "12-week schedule and policies.", "keywords": ["schedule","topics","assessment","policies"] }
+]

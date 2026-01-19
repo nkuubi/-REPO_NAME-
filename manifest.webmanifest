@@ -1,0 +1,1 @@
+{ "name": "Real Analysis", "short_name": "RA", "start_url": ".", "scope": ".", "display": "standalone", "theme_color": "#d4a017", "background_color": "#fffdf8", "icons": [ { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" } ] }

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Syllabus • Real Analysis</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./"><img src="assets/logo.svg" alt="RA" width="36" height="36" /><span>Real Analysis</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <ul id="nav-menu" class="menu">
+          <li><a aria-current="page" href="syllabus.html">Syllabus</a></li>
+          <li><a href="lectures/">Lectures</a></li>
+          <li><a href="exercises/">Exercises</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <h1>Syllabus</h1>
+      <section class="card">
+        <h2>Overview</h2>
+        <p>Real Analysis develops rigorous foundations for calculus and beyond, focusing on proof and structure.</p>
+      </section>
+
+      <section class="card">
+        <h2>Schedule (12 weeks)</h2>
+        <ol class="outline-list">
+          <li>Foundations: completeness, $\sup/\inf$, Archimedean property</li>
+          <li>Sequences: limits, Cauchy, monotone convergence</li>
+          <li>Series: tests, absolute vs conditional convergence</li>
+          <li>Limits and continuity: $\varepsilon$–$\delta$, uniform continuity</li>
+          <li>Differentiation: MVT, L’Hôpital, Taylor’s theorem</li>
+          <li>Riemann integration: integrability, FTC</li>
+          <li>Metric spaces: open/closed, continuity, completeness</li>
+          <li>Compactness: sequential compactness, Heine–Borel</li>
+          <li>Series of functions: power series, uniform convergence</li>
+          <li>Interchange of limits: integration/differentiation under the limit</li>
+          <li>Measure (intro): outer measure, measurable sets</li>
+          <li>Lebesgue integral (intro): convergence theorems (statements)</li>
+        </ol>
+      </section>
+
+      <section class="grid cards-3">
+        <article class="card"><h2>Texts</h2><p>See <a href="resources.html">Resources</a>.</p></article>
+        <article class="card"><h2>Assessment</h2><p>Weekly problem sets; midterm and final (optional for self‑study).</p></article>
+        <article class="card"><h2>Policies</h2><p>Proofs must be your own. You may discuss ideas; cite any sources used.</p></article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p><a href="./">Back to home</a></p></div></footer>
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }, svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lectures • Real Analysis</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../"><img src="../assets/logo.svg" alt="RA" width="36" height="36" /><span>Real Analysis</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <ul id="nav-menu" class="menu">
+          <li><a href="../syllabus.html">Syllabus</a></li>
+          <li><a aria-current="page" href="./">Lectures</a></li>
+          <li><a href="../exercises/">Exercises</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="../" aria-label="Home">⌂</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <h1>Lectures</h1>
+      <p>Each section includes key definitions, theorems, proofs, and short exercises. Inline math uses $\LaTeX$ via MathJax.</p>
+
+      <nav class="toc card" aria-label="Lecture sections">
+        <ol class="outline-list">
+          <li><a href="#foundations">Foundations</a></li>
+          <li><a href="#sequences">Sequences and Series of Numbers</a></li>
+          <li><a href="#limits">Limits and Continuity</a></li>
+          <li><a href="#differentiation">Differentiation</a></li>
+          <li><a href="#integration">Integration</a></li>
+          <li><a href="#metric">Metric Spaces</a></li>
+          <li><a href="#series-functions">Series of Functions</a></li>
+          <li><a href="#uniform">Uniform Convergence</a></li>
+          <li><a href="#measure">Measure & Lebesgue (Intro)</a></li>
+        </ol>
+      </nav>
+
+      <section id="foundations" class="lecture-section">
+        <h2>Foundations</h2>
+        <p><strong>Completeness axiom.</strong> Every nonempty subset $S \subseteq \mathbb{R}$ that is bounded above has a least upper bound $\sup S \in \mathbb{R}$.</p>
+        <p><strong>Nested intervals.</strong> If $[a_n,b_n]$ is a nested sequence with $b_n-a_n\to 0$, then $\bigcap_n [a_n,b_n]$ contains exactly one point.</p>
+        <div class="card">
+          <h3>Key ideas</h3>
+          <ul>
+            <li>Order properties, bounds, $\sup$ and $\inf$</li>
+            <li>Archimedean property, density of $\mathbb{Q}$ in $\mathbb{R}$</li>
+            <li>Countability; $\mathbb{Q}$ countable, $\mathbb{R}$ uncountable</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="sequences" class="lecture-section">
+        <h2>Sequences and Series of Numbers</h2>
+        <p>$\{x_n\}$ converges to $\ell$ if $\forall\,\varepsilon>0\,\exists N\,\forall n\ge N:\ \lvert x_n-\ell\rvert<\varepsilon$.</p>
+        <div class="grid cards-3">
+          <article class="card"><h3>Convergence tests</h3><p>Comparison, ratio, root, integral test; absolute vs conditional convergence.</p></article>
+          <article class="card"><h3>Cauchy sequences</h3><p>In $\mathbb{R}$: Cauchy $\iff$ convergent (uses completeness).</p></article>
+          <article class="card"><h3>Series</h3><p>Partial sums, geometric series, alternating series test; rearrangements.</p></article>
+        </div>
+      </section>
+
+      <section id="limits" class="lecture-section">
+        <h2>Limits and Continuity</h2>
+        <p>$\lim_{x\to a} f(x) = L$ iff $\forall\,\varepsilon>0\,\exists\,\delta>0\,\forall x: 0<\lvert x-a\rvert<\delta \Rightarrow \lvert f(x)-L\rvert<\varepsilon$.</p>
+        <p><strong>Continuity.</strong> $f$ continuous at $a$ iff $\lim_{x\to a}f(x)=f(a)$; equivalent to pre-images of open sets being open.</p>
+      </section>
+
+      <section id="differentiation" class="lecture-section">
+        <h2>Differentiation</h2>
+        <p>Mean Value Theorem; monotonicity from derivative sign; Taylor’s theorem with remainder.</p>
+      </section>
+
+      <section id="integration" class="lecture-section">
+        <h2>Integration</h2>
+        <p>Riemann integrability via upper/lower sums; integrability of continuous and monotone functions; Fundamental Theorem of Calculus.</p>
+      </section>
+
+      <section id="metric" class="lecture-section">
+        <h2>Metric Spaces</h2>
+        <p>Balls, open/closed sets, convergence, completeness, and compactness (Heine–Borel in $\mathbb{R}^n$).</p>
+      </section>
+
+      <section id="series-functions" class="lecture-section">
+        <h2>Series of Functions</h2>
+        <p>Pointwise vs uniform convergence; Weierstrass M-test; term-by-term integration/differentiation under uniform convergence.</p>
+      </section>
+
+      <section id="uniform" class="lecture-section">
+        <h2>Uniform Convergence</h2>
+        <p>Uniform continuity; interchange of limits with integrals/derivatives; Arzelà–Ascoli (statement).</p>
+      </section>
+
+      <section id="measure" class="lecture-section">
+        <h2>Measure and Lebesgue (Intro)</h2>
+        <p>Outer measure, measurable sets, measurable functions; comparison with Riemann; convergence theorems (statements).</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p><a href="../">Back to home</a></p></div></footer>
+
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }, svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script type="module" src="../scripts/main.js"></script>
+</body>
+</html>

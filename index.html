@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real Analysis</title>
+  <meta name="description" content="A modern, rigorous Real Analysis site with lectures, exercises, and resources." />
+  <meta name="theme-color" content="#d4a017" />
+  <link rel="preload" href="assets/styles.css" as="style" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta property="og:title" content="Real Analysis" />
+  <meta property="og:description" content="A modern, rigorous Real Analysis site with lectures, exercises, and resources." />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Real Analysis Home">
+        <img src="assets/logo.svg" alt="RA" width="36" height="36" />
+        <span>Real Analysis</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <ul id="nav-menu" class="menu">
+          <li><a href="syllabus.html">Syllabus</a></li>
+          <li><a href="lectures/">Lectures</a></li>
+          <li><a href="exercises/">Exercises</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="search-open" class="icon-btn" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="Open search">🔎</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Real Analysis</h1>
+          <p>A rigorous, concept-first journey through limits, continuity, differentiation, integration, and metric spaces.</p>
+          <div class="cta">
+            <a class="btn" href="lectures/">Start the lectures</a>
+            <a class="btn secondary" href="syllabus.html">View syllabus</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <section class="features section">
+      <div class="container">
+        <h2 class="section-title">What you'll get</h2>
+        <div class="grid cards-3">
+          <article class="card">
+            <h3>Concise, rigorous notes</h3>
+            <p>Definitions, theorems, and proofs presented cleanly, with intuitive commentary where helpful.</p>
+          </article>
+          <article class="card">
+            <h3>Exercises with hints</h3>
+            <p>Carefully curated problems that build technique and insight, paired with structured hints.</p>
+          </article>
+          <article class="card">
+            <h3>Works offline</h3>
+            <p>Install to your device and read anywhere—no account, no build step. Math is rendered with MathJax.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="outline section alt">
+      <div class="container">
+        <h2 class="section-title">Course outline</h2>
+        <ol class="outline-list">
+          <li><a href="lectures/#foundations">Foundations: sets, functions, ℝ axioms, completeness</a></li>
+          <li><a href="lectures/#sequences">Sequences and series of numbers</a></li>
+          <li><a href="lectures/#limits">Limits and continuity</a></li>
+          <li><a href="lectures/#differentiation">Differentiation</a></li>
+          <li><a href="lectures/#integration">Riemann integration</a></li>
+          <li><a href="lectures/#metric">Metric spaces</a></li>
+          <li><a href="lectures/#series-functions">Series of functions</a></li>
+          <li><a href="lectures/#uniform">Uniform convergence</a></li>
+          <li><a href="lectures/#measure">Measure and Lebesgue integration (intro)</a></li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Real Analysis • Built with HTML/CSS/JS • <a href="resources.html">Resources</a></p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" class="search-dialog" aria-label="Site search">
+    <form id="search-form" method="dialog" class="search-form" role="search">
+      <input id="search-input" name="q" type="search" placeholder="Search concepts, theorems, topics…" autocomplete="off" />
+      <button type="submit" class="icon-btn" aria-label="Close">✖</button>
+    </form>
+    <div id="search-results" class="search-results" role="listbox" aria-live="polite"></div>
+  </dialog>
+
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }, svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
